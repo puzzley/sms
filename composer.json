@@ -35,6 +35,18 @@
             "Puzzley\\SMS\\": "src/"
         }
     },
+    "autoload-dev": {
+        "psr-4": {
+            "Puzzley\\SMS\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "smoke": "php tests/smoke_farazsms.php"
+    },
     "extra": {
         "laravel": {
             "providers": [
